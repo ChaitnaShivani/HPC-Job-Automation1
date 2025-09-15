@@ -1,0 +1,5 @@
+Starting fail job
+Traceback (most recent call last):
+  File "E:\HPC-Job-Automation\fail_job.py", line 2, in <module>
+    raise RuntimeError('simulated failure')
+RuntimeError: simulated failure
